@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Addy Osmani: Critical thinking when agents do the work (X article)",
+   "url": "https://x.com/addyosmani/status/2117512471930167377",
+   "domain": "x.com",
+   "category": "articles",
+   "type": "Post",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs"
+   ],
+   "added": "2026-11-28T14:10:55Z"
+  },
+  {
    "title": "Agent Recovery Gone Wrong: Measuring harm beyond duplicate calls (arXiv 2611.31554)",
    "url": "https://arxiv.org/abs/2611.31554",
    "domain": "arxiv.org",
