@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "title": "Deepak Mahto: Exploring PostgreSQL 19, Part 1: INSERT ON CONFLICT DO SELECT",
+   "url": "https://databaserookies.wordpress.com/2026/12/01/exploring-postgresql-19-part-1-insert-on-conflict-do-select/",
+   "domain": "databaserookies.wordpress.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-01T07:04:13Z"
+  },
+  {
+   "title": "Jeremy Schneider: Introducing CNPG Extensions Catalog",
+   "url": "https://ardentperf.com/2026/11/30/introducing-cnpg-extensions-catalog/",
+   "domain": "ardentperf.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-01T07:04:13Z"
+  },
+  {
    "title": "Andrew Wilkinson (Tiny): Software Ate the World. Now It's Starving to Death. (X article)",
    "url": "https://x.com/awilkinson/status/2127434438682542350",
    "domain": "x.com",
