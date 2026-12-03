@@ -1,6 +1,55 @@
 {
  "items": [
   {
+   "title": "Umair Shahid (Stormatics): How a 40 TB PostgreSQL Cutover Took One Night",
+   "url": "https://stormatics.tech/blogs/40-tb-postgresql-cutover",
+   "domain": "stormatics.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-02T07:12:37Z"
+  },
+  {
+   "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning (arXiv 2612.01313)",
+   "url": "https://arxiv.org/abs/2612.01313",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-02T07:12:37Z"
+  },
+  {
+   "title": "Jobin Augustine (Percona): Stop Fighting Synchronous Replication: Meet WAIT FOR LSN (Part 1 of 3)",
+   "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1/",
+   "domain": "percona.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-02T07:12:37Z"
+  },
+  {
+   "title": "Dimitri Fontaine: What Changes for SQL in PostgreSQL 19",
+   "url": "https://tapoueh.org/blog/2026/12/what-changes-for-sql-in-postgresql-19/",
+   "domain": "tapoueh.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-02T07:12:37Z"
+  },
+  {
    "title": "Deepak Mahto: Exploring PostgreSQL 19, Part 1: INSERT ON CONFLICT DO SELECT",
    "url": "https://databaserookies.wordpress.com/2026/12/01/exploring-postgresql-19-part-1-insert-on-conflict-do-select/",
    "domain": "databaserookies.wordpress.com",
@@ -101,15 +150,27 @@
    "added": "2026-11-28T14:10:55Z"
   },
   {
-   "title": "Agent Recovery Gone Wrong: Measuring harm beyond duplicate calls (arXiv 2611.31554)",
-   "url": "https://arxiv.org/abs/2611.31554",
-   "domain": "arxiv.org",
-   "category": "papers",
-   "type": "Paper",
+   "title": "Radim Marek (boringSQL): ANALYZE on a mostly-NULL column",
+   "url": "https://boringsql.com/posts/analyze-mostly-null-column/",
+   "domain": "boringsql.com",
+   "category": "articles",
+   "type": "Blog",
    "status": "backlog",
    "topics": [
-    "AI/LLMs",
-    "Databases"
+    "Postgres"
+   ],
+   "added": "2026-11-27T07:05:55Z"
+  },
+  {
+   "title": "Neon: Rethinking read replicas for the lakebase architecture",
+   "url": "https://neon.com/blog/rethinking-read-replicas-for-the-lakebase-architecture",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
    ],
    "added": "2026-11-27T07:05:55Z"
   },
@@ -128,27 +189,15 @@
    "added": "2026-11-27T07:05:55Z"
   },
   {
-   "title": "Neon: Rethinking read replicas for the lakebase architecture",
-   "url": "https://neon.com/blog/rethinking-read-replicas-for-the-lakebase-architecture",
-   "domain": "neon.com",
-   "category": "articles",
-   "type": "Blog",
+   "title": "Agent Recovery Gone Wrong: Measuring harm beyond duplicate calls (arXiv 2611.31554)",
+   "url": "https://arxiv.org/abs/2611.31554",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
    "status": "backlog",
    "topics": [
-    "Postgres",
-    "Industry"
-   ],
-   "added": "2026-11-27T07:05:55Z"
-  },
-  {
-   "title": "Radim Marek (boringSQL): ANALYZE on a mostly-NULL column",
-   "url": "https://boringsql.com/posts/analyze-mostly-null-column/",
-   "domain": "boringsql.com",
-   "category": "articles",
-   "type": "Blog",
-   "status": "backlog",
-   "topics": [
-    "Postgres"
+    "AI/LLMs",
+    "Databases"
    ],
    "added": "2026-11-27T07:05:55Z"
   },
@@ -299,6 +348,19 @@
    "added": "2026-11-25T07:06:48Z"
   },
   {
+   "title": "STARR: HNSW index migration under embedding model change (arXiv 2611.25416)",
+   "url": "https://arxiv.org/abs/2611.25416",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "AI/LLMs"
+   ],
+   "added": "2026-11-24T07:04:49Z"
+  },
+  {
    "title": "ClickHouse expands AWS strategic collaboration ($1.5B+ five-year SCA; agent memory in Managed Postgres)",
    "url": "https://clickhouse.com/blog/clickhouse-expands-aws-strategic-collaboration-scale-unified-enterprise-ai-data-stack",
    "domain": "clickhouse.com",
@@ -333,19 +395,6 @@
    "status": "backlog",
    "topics": [
     "Postgres"
-   ],
-   "added": "2026-11-24T07:04:49Z"
-  },
-  {
-   "title": "STARR: HNSW index migration under embedding model change (arXiv 2611.25416)",
-   "url": "https://arxiv.org/abs/2611.25416",
-   "domain": "arxiv.org",
-   "category": "papers",
-   "type": "Paper",
-   "status": "backlog",
-   "topics": [
-    "Databases",
-    "AI/LLMs"
    ],
    "added": "2026-11-24T07:04:49Z"
   },
@@ -489,6 +538,19 @@
    "added": "2026-11-19T07:09:41Z"
   },
   {
+   "title": "Dimitri Fontaine: Distributed primary keys (multi-region logical replication, measured)",
+   "url": "https://tapoueh.org/blog/2026/11/distributed-primary-keys/",
+   "domain": "tapoueh.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-11-18T07:07:30Z"
+  },
+  {
    "title": "Readie: Low-latency code sandboxes for AI agents (arXiv 2611.22171)",
    "url": "https://arxiv.org/abs/2611.22171",
    "domain": "arxiv.org",
@@ -540,19 +602,6 @@
     "Postgres",
     "ClickHouse",
     "DuckDB"
-   ],
-   "added": "2026-11-18T07:07:30Z"
-  },
-  {
-   "title": "Dimitri Fontaine: Distributed primary keys (multi-region logical replication, measured)",
-   "url": "https://tapoueh.org/blog/2026/11/distributed-primary-keys/",
-   "domain": "tapoueh.org",
-   "category": "articles",
-   "type": "Blog",
-   "status": "backlog",
-   "topics": [
-    "Postgres",
-    "Databases"
    ],
    "added": "2026-11-18T07:07:30Z"
   },
