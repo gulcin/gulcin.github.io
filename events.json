@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "date": "2027-05-26",
+   "end": "2027-05-28",
+   "event": "DevOps Pro Europe 2027",
+   "city": "Riga",
+   "country": "Latvia",
+   "venue": "Apollo Kino Akropole",
+   "title": "Databases in the age of agents",
+   "role": "speaker",
+   "url": "https://devopsproeurope.eu/",
+   "year": "2027",
+   "tz": "Europe/Riga",
+   "note": "Day TBA. The conference runs 26–28 May.",
+   "abstract": "Databases were designed for humans: long-lived connections, predictable traffic and slowly evolving schemas, assumptions that agent-driven systems break with bursty, unpredictable workloads at a scale they were not built for. Covers four patterns: many short tool queries, evaluation environments that need fast cloning and isolation, development agents treating the database as disposable, and hybrid relational, vector and document memory, plus what PostgreSQL needs to remain the default while correctness, durability and operational safety stay non-negotiable."
+  },
+  {
    "date": "2027-03-17",
    "end": "2027-03-19",
    "event": "Booster Conference 2027",
