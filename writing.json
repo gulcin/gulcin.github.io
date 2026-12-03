@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks",
+      "url": "https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics",
+      "publisher": "ClickHouse",
+      "date": "2026-12-03",
+      "coauthors": [
+        "Lionel Palacin"
+      ],
+      "tags": [
+        "Postgres"
+      ]
+    },
+    {
       "title": "PostgreSQL 19 on ClickHouse Managed Postgres, from day one",
       "url": "https://clickhouse.com/blog/postgresql-19-on-clickhouse-managed-postgres-from-day-one",
       "publisher": "ClickHouse",
