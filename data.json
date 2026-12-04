@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "title": "Neon: pg_mooncake is gone, long live mooncake (and the case for LTAP)",
+   "url": "https://neon.com/blog/pg-mooncake-is-gone-long-live-mooncake",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "DuckDB",
+    "Databases"
+   ],
+   "added": "2026-12-03T07:10:33Z"
+  },
+  {
+   "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models (arXiv 2612.00949)",
+   "url": "https://arxiv.org/abs/2612.00949",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases",
+    "DuckDB"
+   ],
+   "added": "2026-12-03T07:10:33Z"
+  },
+  {
+   "title": "Deepak Mahto: Exploring PostgreSQL 19, Part 2: SELECT expression INTO in PL/pgSQL",
+   "url": "https://databaserookies.wordpress.com/2026/12/03/exploring-postgresql-19-part-2-select-expression-into-plpgsql/",
+   "domain": "databaserookies.wordpress.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-03T07:10:33Z"
+  },
+  {
+   "title": "AWS (Matt Wood): AWS helps agents do more with your data (agent-ready Aurora, DuckDB in Athena)",
+   "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+   "domain": "aws.amazon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "DuckDB",
+    "AI/LLMs",
+    "Industry",
+    "Databases"
+   ],
+   "added": "2026-12-03T07:10:33Z"
+  },
+  {
    "title": "Umair Shahid (Stormatics): How a 40 TB PostgreSQL Cutover Took One Night",
    "url": "https://stormatics.tech/blogs/40-tb-postgresql-cutover",
    "domain": "stormatics.tech",
