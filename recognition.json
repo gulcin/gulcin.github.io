@@ -287,6 +287,20 @@
   "kind": "organizing"
  },
  {
+  "date": "2026-11-26",
+  "source": "postgres-contrib.org",
+  "title": "Contributions for week 46: Talk at code::dive 2026 on 19 November",
+  "url": "https://postgres-contrib.org/post/105/",
+  "kind": "talk"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "postgres-contrib.org",
+  "title": "Contributions for week 47: Speaker at PGConf Poland 2026 on 24 November",
+  "url": "https://postgres-contrib.org/post/106/",
+  "kind": "talk"
+ },
+ {
   "date": "2024",
   "source": "postgresql.org",
   "title": "Listed on PostgreSQL Community Contributors page",

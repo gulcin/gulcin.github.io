@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "title": "Schedule - Gülçin Yıldırım Jelinek — PGConf.PL 2026",
+   "url": "https://www.postgresql.eu/events/pgconfpl2026/schedule/speaker/281-gulcin-yldrm-jelinek/",
+   "publisher": "PostgreSQL Europe (PGConf.PL)",
+   "date": "2026-11-24",
+   "kind": "speaker-page",
+   "context": "PGConf.PL 2026 Gdańsk speaker profile (ClickHouse)"
+  },
+  {
+   "title": "November 2026 newsletter",
+   "url": "https://clickhouse.com/blog/202611-newsletter",
+   "publisher": "ClickHouse (Mark Needham)",
+   "date": "2026-11-20",
+   "kind": "blog",
+   "context": "Notes she and Lionel Palacin make the case for testing faster Postgres before adding local data sync, linking her “Does your application need local data or faster Postgres?” post"
+  },
+  {
    "title": "PGConf.EU 2026 MEGAPOST: a busy week in Valencia",
    "url": "https://vyruss.org/blog/pgconfeu-2026-megapost.html",
    "publisher": "Jimmy Angelakos (vyruss.org)",
@@ -47,6 +63,22 @@
    "date": "2026-10-13",
    "kind": "blog",
    "context": "Recommends her talk with Petr Jelinek, “Postgres for Everything, Until It Isn’t”"
+  },
+  {
+   "title": "ClickHouse release 26.9",
+   "url": "https://clickhouse.com/blog/clickhouse-release-26-09",
+   "publisher": "ClickHouse",
+   "date": "2026-09-24",
+   "kind": "blog",
+   "context": "Listed among release contributors"
+  },
+  {
+   "title": "September 2026 newsletter",
+   "url": "https://clickhouse.com/blog/202609-newsletter",
+   "publisher": "ClickHouse (Mark Needham)",
+   "date": "2026-09-17",
+   "kind": "blog",
+   "context": "Notes she has started a series of blog posts on Postgres 19"
   },
   {
    "title": "What’s New with Monitoring in PostgreSQL 19 | Percona Live 2026",
