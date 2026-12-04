@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "title": "What’s New with Monitoring in PostgreSQL 19, Gülçin Yıldırım Jelínek",
+   "url": "https://www.youtube.com/watch?v=em9dOqN2gXg",
+   "video_id": "em9dOqN2gXg",
+   "channel": "Percona",
+   "event": "Percona Live 2026",
+   "kind": "talk",
+   "date": "2026-11-19",
+   "thumbnail": "https://i.ytimg.com/vi/em9dOqN2gXg/hqdefault.jpg"
+  },
+  {
    "title": "ClickHouse Managed Postgres",
    "url": "https://www.youtube.com/watch?v=nrwtBRGa3wY",
    "video_id": "nrwtBRGa3wY",
