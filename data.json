@@ -1,18 +1,43 @@
 {
  "items": [
   {
-   "title": "Neon: pg_mooncake is gone, long live mooncake (and the case for LTAP)",
-   "url": "https://neon.com/blog/pg-mooncake-is-gone-long-live-mooncake",
-   "domain": "neon.com",
+   "title": "depesz: Missed in PostgreSQL 19: Toggle logical decoding dynamically based on logical slot presence",
+   "url": "https://www.depesz.com/2026/12/02/missed-in-postgresql-19-toggle-logical-decoding-dynamically-based-on-logical-slot-presence/",
+   "domain": "depesz.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-04T07:05:22Z"
+  },
+  {
+   "title": "Zsolt Parragi (Percona): The day PostgreSQL stood still",
+   "url": "https://percona.community/blog/2026/12/03/the-day-postgresql-stood-still/",
+   "domain": "percona.community",
    "category": "articles",
    "type": "Blog",
    "status": "backlog",
    "topics": [
     "Postgres",
-    "DuckDB",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2026-12-04T07:05:22Z"
+  },
+  {
+   "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming (arXiv 2612.04701)",
+   "url": "https://arxiv.org/abs/2612.04701",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
     "Databases"
    ],
-   "added": "2026-12-03T07:10:33Z"
+   "added": "2026-12-04T07:05:22Z"
   },
   {
    "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models (arXiv 2612.00949)",
@@ -51,6 +76,20 @@
     "DuckDB",
     "AI/LLMs",
     "Industry",
+    "Databases"
+   ],
+   "added": "2026-12-03T07:10:33Z"
+  },
+  {
+   "title": "Neon: pg_mooncake is gone, long live mooncake (and the case for LTAP)",
+   "url": "https://neon.com/blog/pg-mooncake-is-gone-long-live-mooncake",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "DuckDB",
     "Databases"
    ],
    "added": "2026-12-03T07:10:33Z"
