@@ -46,6 +46,20 @@
    "abstract": "Every Postgres performance tool, and now every AI assistant, is happy to tell you what to fix: add this index, rewrite that query, raise that parameter. “You’re absolutely right” comes free with the recommendation. What doesn’t come free is the proof: did the planner actually pick the new index, did the change regress writes, will the DDL take a lock the application can’t tolerate? We rarely have the time to verify all of this advice, some of which may be wrong, and applying unchecked advice to production is how a performance fix becomes an incident. So the recommendation lands in the “later” pile, and the pile grows.\n\nThis talk shows an open-source workflow that makes a recommendation earn its way into production: gather evidence, generate candidate fixes (rule-based and LLM-generated), test them on a branch or clone of production with the captured workload replayed against it, measure the impact in plans, buffers and timings, and only then deploy with the guard rails Postgres already has: CREATE INDEX CONCURRENTLY, lock_timeout, statement_timeout and a rollback path. The advisor we built for ClickHouse Managed Postgres is the running example, including the recommendations it got wrong. Every step uses tooling you can run against your own Postgres, and the workflow is packaged as a set of agent skills so you can replicate the same discipline on whatever database you like."
   },
   {
+   "date": "2027-01-30",
+   "end": "2027-01-30",
+   "event": "FOSDEM 2027 (PostgreSQL devroom)",
+   "city": "Brussels",
+   "country": "Belgium",
+   "venue": "ULB Solbosch Campus",
+   "title": "What’s New with Monitoring in PostgreSQL 19",
+   "role": "speaker",
+   "url": "https://www.fosdem.org/2027/",
+   "year": "2027",
+   "tz": "Europe/Brussels",
+   "abstract": "PostgreSQL 19 ships a focused set of monitoring improvements that, taken together, close several long-standing observability gaps. This talk walks through the changes that matter most for DBAs, platform engineers and tooling authors.\n\nOn the logging side, `log_lock_waits` is now enabled by default, making lock contention visible out of the box without manual configuration. `log_min_messages` now accepts a comma-separated list of type:level pairs, letting operators set different log verbosity per process type. Autoanalyze logging is also split from autovacuum with the new `log_autoanalyze_min_duration` setting, giving independent control over two very different maintenance operations.\n\nFor WAL and I/O observability, VACUUM and ANALYZE logging now report WAL full page write bytes, surfacing the true I/O cost of maintenance workloads. New wait events cover WAL write and flush LSNs, while new I/O wait events for COPY operations on pipes, files and programs fill coverage gaps that previously made it difficult to attribute I/O time to specific operations.\n\nMessages from remote servers (replication, postgres_fdw, and dblink) now appear in the server log in the same format as local messages, making log correlation across distributed setups significantly easier.\n\nFinally, the new `pg_get_multixact_stats()` function exposes multixact activity that was previously opaque and the XID wraparound warning threshold has been raised from 40 million to 100 million transactions, giving operators more lead time to react.\n\nThe talk will close with a look at what these changes mean for existing observability tooling and where gaps remain heading into PostgreSQL 20."
+  },
+  {
    "date": "2026-12-23",
    "start": "18:00",
    "end": "20:00",
