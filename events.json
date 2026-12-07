@@ -60,7 +60,7 @@
    "abstract": "PostgreSQL 19 ships a focused set of monitoring improvements that, taken together, close several long-standing observability gaps. This talk walks through the changes that matter most for DBAs, platform engineers and tooling authors.\n\nOn the logging side, `log_lock_waits` is now enabled by default, making lock contention visible out of the box without manual configuration. `log_min_messages` now accepts a comma-separated list of type:level pairs, letting operators set different log verbosity per process type. Autoanalyze logging is also split from autovacuum with the new `log_autoanalyze_min_duration` setting, giving independent control over two very different maintenance operations.\n\nFor WAL and I/O observability, VACUUM and ANALYZE logging now report WAL full page write bytes, surfacing the true I/O cost of maintenance workloads. New wait events cover WAL write and flush LSNs, while new I/O wait events for COPY operations on pipes, files and programs fill coverage gaps that previously made it difficult to attribute I/O time to specific operations.\n\nMessages from remote servers (replication, postgres_fdw, and dblink) now appear in the server log in the same format as local messages, making log correlation across distributed setups significantly easier.\n\nFinally, the new `pg_get_multixact_stats()` function exposes multixact activity that was previously opaque and the XID wraparound warning threshold has been raised from 40 million to 100 million transactions, giving operators more lead time to react.\n\nThe talk will close with a look at what these changes mean for existing observability tooling and where gaps remain heading into PostgreSQL 20."
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "start": "18:00",
    "end": "20:00",
    "event": "PostgreSQL Istanbul Meetup - December 2026 Edition",
@@ -104,6 +104,7 @@
    "role": "speaker",
    "photos": "albums.html#codedive-2026",
    "url": "https://codedive.pl/?session=238-databases-in-the-age-of-agents#agenda",
+   "video": "https://www.youtube.com/watch?v=oq4KeRNuiqE",
    "slides": "slides/codedive-2026-databases-in-the-age-of-agents.pdf",
    "year": "2026",
    "time": "10:55–11:15",
