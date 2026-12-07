@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "title": "Databases in the Age of Agents | Gülçin Yıldırım Jelinek | Dive Stage",
+   "url": "https://www.youtube.com/watch?v=oq4KeRNuiqE",
+   "video_id": "oq4KeRNuiqE",
+   "channel": "code::dive conference",
+   "event": "code::dive 2026",
+   "kind": "talk",
+   "date": "2026-12-06",
+   "thumbnail": "https://i.ytimg.com/vi/oq4KeRNuiqE/hqdefault.jpg"
+  },
+  {
    "title": "What’s New with Monitoring in PostgreSQL 19, Gülçin Yıldırım Jelínek",
    "url": "https://www.youtube.com/watch?v=em9dOqN2gXg",
    "video_id": "em9dOqN2gXg",
