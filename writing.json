@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "publisher": "ClickHouse",
+      "date": "2026-12-09",
+      "coauthors": [
+        "Andrey Chudnovskiy"
+      ],
+      "tags": [
+        "Postgres"
+      ]
+    },
+    {
       "title": "Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks",
       "url": "https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics",
       "publisher": "ClickHouse",
