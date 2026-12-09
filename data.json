@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "title": "Deepak Mahto: Exploring PostgreSQL 19, Part 5: COPY for Developers (JSON output, partitioned tables, ON_ERROR set_null, HEADER n)",
+   "url": "https://databaserookies.wordpress.com/2026/12/08/exploring-postgresql-19-part-5-copy-for-developers/",
+   "domain": "databaserookies.wordpress.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-08T07:07:55Z"
+  },
+  {
+   "title": "Laurenz Albe (Cybertec): Tuning n_distinct to guide the query planner",
+   "url": "https://www.cybertec-postgresql.com/en/tuning-n_distinct-to-guide-the-query-planner/",
+   "domain": "cybertec-postgresql.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-08T07:07:55Z"
+  },
+  {
+   "title": "Radim Marek (boringSQL): One Postgres branch after another",
+   "url": "https://boringsql.com/posts/how-postgresql-branching/",
+   "domain": "boringsql.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-08T07:07:55Z"
+  },
+  {
+   "title": "Sajish Krishnan: I killed the primary 30 times. Patroni at defaults lost acknowledged writes twice.",
+   "url": "https://sajish85.github.io/2026/12/06/i-killed-the-primary-30-times.html",
+   "domain": "sajish85.github.io",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-08T07:07:55Z"
+  },
+  {
+   "title": "Vector Joins in a GPU SQL Engine (arXiv 2612.06699)",
+   "url": "https://arxiv.org/abs/2612.06699",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "DuckDB",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-08T07:07:55Z"
+  },
+  {
    "title": "ClickHouse release 26.11 (static binary, Vortex files, new JOIN optimizer, INSERT ... RETURNING)",
    "url": "https://clickhouse.com/blog/clickhouse-release-26-11",
    "domain": "clickhouse.com",
