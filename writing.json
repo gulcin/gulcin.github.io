@@ -10,6 +10,13 @@
       ],
       "tags": [
         "Postgres"
+      ],
+      "featured": [
+        {
+          "name": "Hacker News",
+          "label": "Hacker News front page (peak #9)",
+          "url": "https://news.ycombinator.com/item?id=50835970"
+        }
       ]
     },
     {
