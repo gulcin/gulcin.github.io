@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance (arXiv 2612.10717)",
+   "url": "https://arxiv.org/abs/2612.10717",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-09T07:13:10Z"
+  },
+  {
+   "title": "Jimmy Angelakos (pgEdge): ColdFront 1.0, a cold tier you can write to in Postgres",
+   "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+   "domain": "pgedge.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "DuckDB",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-09T07:13:10Z"
+  },
+  {
+   "title": "Nikolay Samokhvalov (PostgresAI): pg_ash 2.0, Active Session History in pure SQL for humans and AI agents",
+   "url": "https://postgres.ai/blog/20261207-pg-ash-2-0",
+   "domain": "postgres.ai",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-09T07:13:10Z"
+  },
+  {
    "title": "Deepak Mahto: Exploring PostgreSQL 19, Part 5: COPY for Developers (JSON output, partitioned tables, ON_ERROR set_null, HEADER n)",
    "url": "https://databaserookies.wordpress.com/2026/12/08/exploring-postgresql-19-part-5-copy-for-developers/",
    "domain": "databaserookies.wordpress.com",
