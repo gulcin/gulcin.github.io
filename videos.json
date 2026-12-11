@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "Gülçin Yıldırım Jelinek: What’s New with Monitoring in PostgreSQL 19",
+   "url": "https://www.youtube.com/watch?v=NIvrj_ZW9Rs",
+   "video_id": "NIvrj_ZW9Rs",
+   "channel": "PostgreSQL Europe",
+   "event": "PGConf.EU 2026",
+   "kind": "talk",
+   "date": "2026-12-11",
+   "thumbnail": "https://i.ytimg.com/vi/NIvrj_ZW9Rs/hqdefault.jpg"
+  },
+  {
+   "title": "Gülçin Yıldırım Jelinek, Petr Jelinek: Postgres for Everything, Until It Isn't",
+   "url": "https://www.youtube.com/watch?v=63L7R7-gUw4",
+   "video_id": "63L7R7-gUw4",
+   "channel": "PostgreSQL Europe",
+   "event": "PGConf.EU 2026",
+   "kind": "talk",
+   "date": "2026-12-11",
+   "thumbnail": "https://i.ytimg.com/vi/63L7R7-gUw4/hqdefault.jpg"
+  },
+  {
    "title": "Databases in the Age of Agents | Gülçin Yıldırım Jelinek | Dive Stage",
    "url": "https://www.youtube.com/watch?v=oq4KeRNuiqE",
    "video_id": "oq4KeRNuiqE",
