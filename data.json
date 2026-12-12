@@ -1,6 +1,73 @@
 {
  "items": [
   {
+   "title": "BranchBenchV2 for Agentic Data Workloads (arXiv 2612.09305)",
+   "url": "https://arxiv.org/abs/2612.09305",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "AI/LLMs",
+    "Postgres"
+   ],
+   "added": "2026-12-11T07:11:02Z"
+  },
+  {
+   "title": "Gabriele Bartolini: CloudNativePG 1.31 (resilient failover, secure defaults, PostgreSQL 19)",
+   "url": "https://www.gabrielebartolini.it/articles/2026/12/cloudnativepg-1.31-resilient-failover-secure-defaults-and-postgresql-19/",
+   "domain": "gabrielebartolini.it",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-11T07:11:02Z"
+  },
+  {
+   "title": "Pavlo Golub: Postgres 19 broke every trend the project tracks [VIDEO]",
+   "url": "https://pashagolub.github.io/blog/2026/pg-19-in-numbers/",
+   "domain": "pashagolub.github.io",
+   "category": "podcasts",
+   "type": "Talk/Video",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2026-12-11T07:11:02Z"
+  },
+  {
+   "title": "PlanetScale (Matt Blewitt): What's the rush? Postgres 19.0 at PlanetScale (preview only until 19.1)",
+   "url": "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale",
+   "domain": "planetscale.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
+   ],
+   "added": "2026-12-11T07:11:02Z"
+  },
+  {
+   "title": "Robert Haas: LLM Bug Finders vs. Human Bug Fixers",
+   "url": "https://rhaas.dev/blog/2026/12/llm-bug-finders-vs-human-bug-fixers/",
+   "domain": "rhaas.dev",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-11T07:11:02Z"
+  },
+  {
    "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness (arXiv 2612.13739)",
    "url": "https://arxiv.org/abs/2612.13739",
    "domain": "arxiv.org",
