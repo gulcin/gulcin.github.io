@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "title": "Awide Labs (Semyon Binev): Inside LogIndex Part II, removing locks on the replica read path",
+   "url": "https://awide.tech/blog/three-locks-replica-read-path",
+   "domain": "awide.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
+   "title": "CWI (Kuffo, van Noort, Boncz): Rethinking Vector Search with Local Indexes / DuckIR (arXiv 2612.21906)",
+   "url": "https://arxiv.org/abs/2612.21906",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "DuckDB",
+    "Databases",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
+   "title": "depesz: Missed in PostgreSQL 19: Add EXPLAIN (IO)",
+   "url": "https://www.depesz.com/2026/12/14/missed-in-postgresql-19-add-explain-io/",
+   "domain": "depesz.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
+   "title": "Fractal: Branchable databases with CXL shared memory (arXiv 2612.21227)",
+   "url": "https://arxiv.org/abs/2612.21227",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
+   "title": "Jimmy Angelakos: radar + radar-analyst, diagnosing PostgreSQL from one zip file",
+   "url": "https://vyruss.org/blog/radar-radar-analyst-diagnosing-postgresql-from-one-zip-file.html",
+   "domain": "vyruss.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
+   "title": "Robert Haas: 'Tis the season to submit for pgconf.dev",
+   "url": "https://rhaas.dev/blog/2026/12/tis-the-season-to-submit-for-pgconf-dev/",
+   "domain": "rhaas.dev",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
+   ],
+   "added": "2026-12-15T07:07:23Z"
+  },
+  {
    "title": "ClickHouse (Al Brown): clickhousectl 1.0, rethinking how agents get cloud access",
    "url": "https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
    "domain": "clickhouse.com",
