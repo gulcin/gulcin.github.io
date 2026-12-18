@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "title": "pgconf.pl 2026 [UNLOGGED]: the first one",
+   "url": "https://www.youtube.com/watch?v=MTlwpzDa4hk",
+   "video_id": "MTlwpzDa4hk",
+   "channel": "PAVLOG",
+   "event": "PGConf.PL 2026",
+   "kind": "interview",
+   "date": "2026-12-18",
+   "thumbnail": "https://i.ytimg.com/vi/MTlwpzDa4hk/hqdefault.jpg"
+  },
+  {
    "title": "Gülçin Yıldırım Jelinek: What’s New with Monitoring in PostgreSQL 19",
    "url": "https://www.youtube.com/watch?v=NIvrj_ZW9Rs",
    "video_id": "NIvrj_ZW9Rs",
