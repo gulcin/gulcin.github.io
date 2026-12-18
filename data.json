@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts (arXiv 2612.26905)",
+   "url": "https://arxiv.org/abs/2612.26905",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "AI/LLMs",
+    "DuckDB"
+   ],
+   "added": "2026-12-17T07:08:08Z"
+  },
+  {
+   "title": "Jeremy Schneider: pg_duckdb COPY Parquet Out of Memory Error",
+   "url": "https://ardentperf.com/2026/12/16/pg_duckdb-copy-parquet-out-of-memory-error/",
+   "domain": "ardentperf.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "DuckDB"
+   ],
+   "added": "2026-12-17T07:08:08Z"
+  },
+  {
+   "title": "Lukas Fittl (pganalyze): PostgreSQL Best Practices, Performance Tuning for Postgres 18, 19 and Future Releases",
+   "url": "https://pganalyze.com/blog/postgresql-best-practices",
+   "domain": "pganalyze.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-17T07:08:08Z"
+  },
+  {
    "title": "ClickHouse (Geoff Genz): A deep-dive into exactly-once ingestion in Kafka ClickPipes",
    "url": "https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes",
    "domain": "clickhouse.com",
