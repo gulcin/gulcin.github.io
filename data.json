@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "title": "AWS (Abhinav Dhandh): Database cluster groups for Amazon Aurora is now available in preview",
+   "url": "https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/",
+   "domain": "aws.amazon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-18T07:07:41Z"
+  },
+  {
+   "title": "ClickHouse (Shankar Iyer & Zheguang Zhao): Vector search without a vector index: quantized codecs in ClickHouse",
+   "url": "https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "Databases",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-18T07:07:41Z"
+  },
+  {
+   "title": "DuckDB (Hannes Mühleisen): The dux Local User Interface for DuckDB (Preview)",
+   "url": "https://duckdb.org/2026/12/16/dux-preview.html",
+   "domain": "duckdb.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "DuckDB",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-18T07:07:41Z"
+  },
+  {
+   "title": "Shridhar Khanal (Stormatics): PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (Part 2)",
+   "url": "https://stormatics.tech/blogs/postgresql-pid-1-container-signals-part-2",
+   "domain": "stormatics.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-18T07:07:41Z"
+  },
+  {
+   "title": "Supabase (Cemal Kılıç): Supabase MCP now supports managed authorization in ChatGPT",
+   "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt",
+   "domain": "supabase.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2026-12-18T07:07:41Z"
+  },
+  {
    "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts (arXiv 2612.26905)",
    "url": "https://arxiv.org/abs/2612.26905",
    "domain": "arxiv.org",
