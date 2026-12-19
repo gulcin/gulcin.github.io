@@ -32,6 +32,18 @@
    "abstract": "Databases were designed for humans: long-lived connections, predictable traffic and slowly evolving schemas, assumptions that agent-driven systems break with bursty, unpredictable workloads at a scale they were not built for. Covers four patterns: many short tool queries, evaluation environments that need fast cloning and isolation, development agents treating the database as disposable, and hybrid relational, vector and document memory, plus what PostgreSQL needs to remain the default while correctness, durability and operational safety stay non-negotiable."
   },
   {
+   "date": "2027-02-25",
+   "event": "Vienna PostgreSQL Meetup",
+   "city": "Vienna",
+   "country": "Austria",
+   "title": "What’s New with Monitoring in PostgreSQL 19",
+   "role": "speaker",
+   "url": "https://cloomba.com/c/pug-vienna",
+   "year": "2027",
+   "tz": "Europe/Vienna",
+   "abstract": "PostgreSQL 19 ships a focused set of monitoring improvements that close several long-standing observability gaps for DBAs, platform engineers and tooling authors. Covers default lock-wait logging, per-process log verbosity, separate autoanalyze logging, WAL and COPY I/O visibility, remote server messages in the server log, pg_get_multixact_stats(), and a higher XID wraparound warning threshold."
+  },
+  {
    "date": "2027-02-12",
    "start": "16:45",
    "end": "17:30",
