@@ -79,6 +79,21 @@
    "abstract": "PostgreSQL 19 ships a focused set of monitoring improvements that, taken together, close several long-standing observability gaps. This talk walks through the changes that matter most for DBAs, platform engineers and tooling authors.\n\nOn the logging side, `log_lock_waits` is now enabled by default, making lock contention visible out of the box without manual configuration. `log_min_messages` now accepts a comma-separated list of type:level pairs, letting operators set different log verbosity per process type. Autoanalyze logging is also split from autovacuum with the new `log_autoanalyze_min_duration` setting, giving independent control over two very different maintenance operations.\n\nFor WAL and I/O observability, VACUUM and ANALYZE logging now report WAL full page write bytes, surfacing the true I/O cost of maintenance workloads. New wait events cover WAL write and flush LSNs, while new I/O wait events for COPY operations on pipes, files and programs fill coverage gaps that previously made it difficult to attribute I/O time to specific operations.\n\nMessages from remote servers (replication, postgres_fdw, and dblink) now appear in the server log in the same format as local messages, making log correlation across distributed setups significantly easier.\n\nFinally, the new `pg_get_multixact_stats()` function exposes multixact activity that was previously opaque and the XID wraparound warning threshold has been raised from 40 million to 100 million transactions, giving operators more lead time to react.\n\nThe talk will close with a look at what these changes mean for existing observability tooling and where gaps remain heading into PostgreSQL 20."
   },
   {
+   "date": "2027-01-28",
+   "end": "2027-01-29",
+   "event": "FOSDEM PGDay 2027",
+   "city": "Brussels",
+   "country": "Belgium",
+   "venue": "Brussels Marriott Hotel Grand Place",
+   "title": "Postgres for Everything, Until It Isn't",
+   "role": "speaker",
+   "url": "https://2027.fosdempgday.org/",
+   "year": "2027",
+   "tz": "Europe/Brussels",
+   "note": "Day TBA. The conference runs 28–29 January.",
+   "abstract": "PostgreSQL is a general-purpose transactional engine whose row store, WAL, MVCC, vacuum and constraint enforcement are tuned for OLTP. That machinery carries a cost for append-heavy telemetry, large analytical scans or datasets in object storage. The talk looks at where the execution model excels, where it strains at scale, and why compositional architectures are emerging around PostgreSQL rather than replacing it."
+  },
+  {
    "date": "2026-12-22",
    "start": "18:00",
    "end": "20:00",
