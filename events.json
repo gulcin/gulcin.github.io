@@ -285,6 +285,19 @@
    "year": "2026"
   },
   {
+   "date": "2026-06-17",
+   "end": "2026-06-17",
+   "event": "POSETTE: An Event for Postgres 2026",
+   "city": "Online",
+   "country": "Online",
+   "title": "What's new with constraints in Postgres 18",
+   "role": "speaker",
+   "url": "https://posetteconf.com/2026/talks/what-s-new-with-constraints-in-postgres-18/",
+   "video": "https://www.youtube.com/watch?v=9e-_FaWmJn4",
+   "year": "2026",
+   "abstract": "PostgreSQL 18 introduces temporal keys, `NOT ENFORCED` constraints, and promotes `NOT NULL` to a first-class constraint. Constraint handling for partitioned tables has also improved. The session walks through these changes with practical examples and finishes with a sneak peek at PostgreSQL 19."
+  },
+  {
    "date": "2026-06-09",
    "end": "2026-06-09",
    "event": "Berlin Buzzwords 2026",
@@ -307,17 +320,6 @@
    "url": "https://p2d2.cz/en/talks/what_you_should_know_about_constraints_in_postgresql_and_whats_new_in_18/",
    "video": "https://www.youtube.com/watch?v=rkDsw6DgdCo",
    "year": "2026"
-  },
-  {
-   "year": "2026",
-   "event": "POSETTE: An Event for Postgres 2026",
-   "city": "Online",
-   "country": "Online",
-   "title": "What's new with constraints in Postgres 18",
-   "role": "speaker",
-   "url": "https://posetteconf.com/speakers/gulcin-yildirim-jelinek/",
-   "video": "https://www.youtube.com/watch?v=9e-_FaWmJn4",
-   "date": "2026"
   },
   {
    "year": "2025",
