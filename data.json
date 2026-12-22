@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Mike Shi): Building headless AI SRE agents with ClickStack MCP API keys",
+   "url": "https://clickhouse.com/blog/building-headless-ai-sre-agents-with-clickstack-mcp-api-keys",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
+   "title": "ClickHouse: How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times",
+   "url": "https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
+   "title": "Jimmy Angelakos: pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+   "url": "https://vyruss.org/blog/pg_statviz-1.3-lock-wait-analysis-postgresql-19.html",
+   "domain": "vyruss.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
+   "title": "Neon (Carlota Soto): You can now set spending limits on Neon",
+   "url": "https://neon.com/blog/neon-spending-limits",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry",
+    "AI/LLMs"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
+   "title": "PlanetScale (Florent Poinsard & Rohit Nayak): Announcing external shards in Neki",
+   "url": "https://planetscale.com/blog/announcing-external-shards-in-neki",
+   "domain": "planetscale.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
+   "title": "Semyon Binev (Awide Labs): Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+   "url": "https://awide.tech/blog/scaling-primary-write-path",
+   "domain": "awide.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-21T07:12:19Z"
+  },
+  {
    "title": "AWS (Abhinav Dhandh): Database cluster groups for Amazon Aurora is now available in preview",
    "url": "https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/",
    "domain": "aws.amazon.com",
