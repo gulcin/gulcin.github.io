@@ -301,6 +301,13 @@
   "kind": "talk"
  },
  {
+  "date": "2026-12-13",
+  "source": "postgres-contrib.org",
+  "title": "Contributions for week 48: Co-organized Prague PostgreSQL Meetup Nov 30 2026 with Mayur B. and Radim Marek",
+  "url": "https://postgres-contrib.org/post/107/",
+  "kind": "organizing"
+ },
+ {
   "date": "2024",
   "source": "postgresql.org",
   "title": "Listed on PostgreSQL Community Contributors page",
