@@ -1,6 +1,87 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Colton Shepard): chmig: Migrating the unmigrateable",
+   "url": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "ClickHouse",
+    "Databases"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
+   "title": "Gene Zhang (arXiv 2612.33805): Pipette: A Self-Checking Query Language for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.33805",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
+   "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator",
+   "url": "https://www.depesz.com/2026/12/20/waiting-for-postgresql-20-add-implies-logical-operator/",
+   "domain": "depesz.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
+   "title": "Huiju Wang et al. (arXiv 2612.32258): Exploitation-Aware Statistics Selection for Cardinality Estimation",
+   "url": "https://arxiv.org/abs/2612.32258",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
+   "title": "Supabase (Cemal Kılıç & Gregor Vand): You can now sign in to Supabase with your Claude account",
+   "url": "https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account",
+   "domain": "supabase.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
+   "title": "Umair Shahid (Stormatics): 3 Billion Dead Tuples: Why tiket.com Did Not Need to Replace Postgres",
+   "url": "https://stormatics.tech/blogs/why-tiket-did-not-need-to-replace-postgres",
+   "domain": "stormatics.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-22T07:06:22Z"
+  },
+  {
    "title": "ClickHouse (Mike Shi): Building headless AI SRE agents with ClickStack MCP API keys",
    "url": "https://clickhouse.com/blog/building-headless-ai-sre-agents-with-clickstack-mcp-api-keys",
    "domain": "clickhouse.com",
