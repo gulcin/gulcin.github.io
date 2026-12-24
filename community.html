@@ -66,6 +66,19 @@
   <p>Outside Postgres, I co-founded Kadın Yazılımcı (Women Developers of Türkiye) in 2013 and still help lead it. In 2023 I started Diva: Dive into AI, an annual conference, and plans for 2027 are already set.</p>
 </div>
 <p class="weekly">Recognized weekly on <a href="https://postgres-contrib.org/" target="_blank" rel="noopener">postgres-contrib.org</a>.</p>
+<ul class="roles" id="recog" hidden></ul>
+<script>
+fetch("recognition.json").then(r=>r.json()).then(items=>{
+  const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const fd=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")?new Date(d+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"";
+  const latest=(Array.isArray(items)?items:[]).filter(i=>i&&i.source==="postgres-contrib.org"&&i.url&&i.title).sort((a,b)=>(b.date||"").localeCompare(a.date||""))[0];
+  if(!latest)return;
+  const el=document.getElementById("recog");
+  const when=fd(latest.date);
+  el.innerHTML=`<li class="ribbon"><a href="${esc(latest.url)}" target="_blank" rel="noopener">${esc(latest.title)}</a><span class="meta">${esc(latest.source)}${when?" · "+esc(when):""}</span></li>`;
+  el.hidden=false;
+}).catch(()=>{});
+</script>
 
 <ol class="tl">
   <li class="year now">
