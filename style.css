@@ -146,6 +146,7 @@ footer:not(.brandfoot)+.tilediv{margin-top:14px}
 .ctl .bio p{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.6;margin:0 0 16px}
 .ctl .weekly{margin:0}
 .ctl .weekly a{color:var(--cobalt);text-decoration:underline;text-underline-offset:3px}
+.ctl #recog{margin:10px 0 0}
 .ctl .ck{margin:14px 0 6px;font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--cobalt)}
 .ctl .slot>.ck:first-child,.ctl .window .ck{margin-top:0;margin-bottom:4px}
 .ctl .committees .ck{color:var(--muted);margin:12px 0 6px}

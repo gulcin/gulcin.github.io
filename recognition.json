@@ -301,6 +301,13 @@
   "kind": "talk"
  },
  {
+  "date": "2026-12-23",
+  "source": "postgres-contrib.org",
+  "title": "Contributions for week 50 & 51: Co-organized Prague PostgreSQL Meetup Dec 15 2026 with Mayur B.; co-organized PostgreSQL Istanbul Meetup Dec 22 2026 with Devrim Gündüz and Bilge Korkmaz Erdim; speaker (with Muhammad Usama)",
+  "url": "https://postgres-contrib.org/post/109/",
+  "kind": "organizing/talk"
+ },
+ {
   "date": "2024",
   "source": "postgresql.org",
   "title": "Listed on PostgreSQL Community Contributors page",
