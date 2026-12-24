@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Amog Iska): Lessons From Strict Overcommit on Postgres",
+   "url": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "ClickHouse"
+   ],
+   "added": "2026-12-23T07:09:22Z"
+  },
+  {
+   "title": "Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer",
+   "url": "https://tapoueh.org/blog/2026/12/maintaining-pgloader-pgcopydb-and-pg_auto_failover-without-an-employer/",
+   "domain": "tapoueh.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
+   ],
+   "added": "2026-12-23T07:09:22Z"
+  },
+  {
+   "title": "Pavel Stehule: new extension pg_search_path_guard",
+   "url": "http://okbob.blogspot.com/2026/12/new-extension-pgsearchpathguard.html",
+   "domain": "okbob.blogspot.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-23T07:09:22Z"
+  },
+  {
+   "title": "Yu Wang et al. (arXiv 2612.36815): Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+   "url": "https://arxiv.org/abs/2612.36815",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-23T07:09:22Z"
+  },
+  {
+   "title": "Zhaoyan Hong et al. (arXiv 2612.36383): CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
+   "url": "https://arxiv.org/abs/2612.36383",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-23T07:09:22Z"
+  },
+  {
    "title": "ClickHouse (Colton Shepard): chmig: Migrating the unmigrateable",
    "url": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
    "domain": "clickhouse.com",
