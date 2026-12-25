@@ -2,6 +2,94 @@
   "note": "Add a photo: drop a JPEG in that album's folder and append one object to its photos array. thumb is optional. {talk} in a caption links the session title. Dates like Oct 20, 2026. No room names. Details in the README.",
   "albums": [
     {
+      "id": "pg-istanbul-meetup-2026",
+      "title": "PostgreSQL Istanbul Meetup 2026",
+      "dates": "Dec 22, 2026",
+      "sort": "2026-12-22",
+      "url": "https://postgresql.istanbul/",
+      "sessions": [
+        {
+          "id": "monitoring-pg19",
+          "date": "Dec 22, 2026",
+          "title": "What’s New with Monitoring in PostgreSQL 19",
+          "url": "https://postgresql.istanbul/"
+        }
+      ],
+      "photos": [
+        {
+          "file": "albums/pg-istanbul-meetup-2026/wide-wait-for-slide.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/wide-wait-for-slide-thumb.jpg",
+          "width": 1280,
+          "height": 960,
+          "session": "monitoring-pg19",
+          "alt": "Wide view from the audience at the PostgreSQL Istanbul Meetup: Gülçin speaking at the front with a microphone, a grey Postgres elephant plush on the podium, and the ‘03 WAIT FOR’ slide on both screens, Dec 22, 2026",
+          "caption": "Speaking at ‘{talk}’, with the Postgres elephant and the ‘03 WAIT FOR’ slide, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/speaking-podium-elephant.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/speaking-podium-elephant-thumb.jpg",
+          "width": 1280,
+          "height": 960,
+          "session": "monitoring-pg19",
+          "alt": "Gülçin speaking into a handheld microphone beside the podium at the PostgreSQL Istanbul Meetup, with a grey Postgres elephant plush on the table and audience members in the foreground, Dec 22, 2026",
+          "caption": "With the microphone beside the podium and the Postgres elephant, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/portrait-speaking-gesturing.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/portrait-speaking-gesturing-thumb.jpg",
+          "width": 960,
+          "height": 1280,
+          "session": "monitoring-pg19",
+          "alt": "Portrait of Gülçin speaking and gesturing with one hand while holding a microphone, seen over the audience’s shoulders at the PostgreSQL Istanbul Meetup, Dec 22, 2026",
+          "caption": "Speaking and gesturing during ‘{talk}’, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/wide-room-log-lock-waits.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/wide-room-log-lock-waits-thumb.jpg",
+          "width": 1280,
+          "height": 960,
+          "session": "monitoring-pg19",
+          "alt": "Wide view from the back of the room at the PostgreSQL Istanbul Meetup, the audience facing two screens showing the slide ‘log_lock_waits is now on by default’, with Gülçin at the front beside the Postgres elephant plush, Dec 22, 2026",
+          "caption": "The room during ‘{talk}’, on the log_lock_waits slide, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/mid-shot-podium-roadmap.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/mid-shot-podium-roadmap-thumb.jpg",
+          "width": 1280,
+          "height": 960,
+          "session": "monitoring-pg19",
+          "alt": "Gülçin at the podium with a microphone at the PostgreSQL Istanbul Meetup, the grey Postgres elephant plush on the table beside her, and the ‘Release roadmap / PostgreSQL 19 is GA’ slide on the screen to the right, Dec 22, 2026",
+          "caption": "At the podium for ‘{talk}’, with the release roadmap slide, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/portrait-hand-raised.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/portrait-hand-raised-thumb.jpg",
+          "width": 960,
+          "height": 1280,
+          "session": "monitoring-pg19",
+          "alt": "Portrait of Gülçin speaking with a microphone and one hand raised at the PostgreSQL Istanbul Meetup, the grey Postgres elephant plush behind her on the podium, seen over the audience, Dec 22, 2026",
+          "caption": "Speaking with one hand raised during ‘{talk}’, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/wide-audience-roadmap.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/wide-audience-roadmap-thumb.jpg",
+          "width": 1280,
+          "height": 960,
+          "session": "monitoring-pg19",
+          "alt": "Wide view from the back of the room at the PostgreSQL Istanbul Meetup, showing the full audience and the screen with the slide ‘Release roadmap / PostgreSQL 19 is GA since Nov 19’, and Gülçin at the front beside the Postgres elephant plush, Dec 22, 2026",
+          "caption": "The full room for ‘{talk}’, on the release roadmap slide, Dec 22, 2026"
+        },
+        {
+          "file": "albums/pg-istanbul-meetup-2026/group-christmas-tree.jpg",
+          "thumb": "albums/pg-istanbul-meetup-2026/group-christmas-tree-thumb.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "Group photo of attendees at the PostgreSQL Istanbul Meetup, standing in rows in front of a decorated Christmas tree in a tall atrium with a glass elevator, Dec 22, 2026",
+          "caption": "Meetup group photo in front of the Christmas tree, Dec 22, 2026"
+        }
+      ]
+    },
+    {
       "id": "pgconfpl-2026",
       "title": "PGConf.PL 2026 · Gdańsk",
       "dates": "Nov 24, 2026",
@@ -171,7 +259,7 @@
     },
     {
       "id": "pg-munich-meetup-2026",
-      "title": "PostgreSQL Munich November 2026 Meetup · Munich",
+      "title": "PostgreSQL Munich Meetup 2026",
       "dates": "Nov 12, 2026",
       "sort": "2026-11-12",
       "url": "https://www.meetup.com/postgresql-meetup-munich/events/317146075/",
