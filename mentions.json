@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "December 2026 newsletter",
+   "url": "https://clickhouse.com/blog/202612-newsletter",
+   "publisher": "ClickHouse (Mark Needham)",
+   "date": "2026-12-18",
+   "kind": "blog",
+   "context": "In the Postgres Round-up, names her and Lionel Palacin and links “Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks”, alongside “PostgreSQL 19 on ClickHouse Managed Postgres, from day one” and “Why Postgres synchronous replication doesn't have to cost 3x”"
+  },
+  {
    "title": "Schedule - Gülçin Yıldırım Jelinek — PGConf.PL 2026",
    "url": "https://www.postgresql.eu/events/pgconfpl2026/schedule/speaker/281-gulcin-yldrm-jelinek/",
    "publisher": "PostgreSQL Europe (PGConf.PL)",
