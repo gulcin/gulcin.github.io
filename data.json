@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "title": "Ashwin Gerard Colaco et al. (arXiv 2612.38503): Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+   "url": "https://arxiv.org/abs/2612.38503",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-24T07:08:51Z"
+  },
+  {
+   "title": "DuckDB (Caitlin Colgrove, Sam Harkness, Geertjan Wielenga): From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
+   "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
+   "domain": "duckdb.org",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "DuckDB",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-24T07:08:51Z"
+  },
+  {
+   "title": "Gabriele Bartolini: CNPG Recipe 29 - Controlling the lifetime of PostgreSQL client certificates in CloudNativePG 1.31",
+   "url": "https://www.gabrielebartolini.it/articles/2026/12/cnpg-recipe-29-controlling-the-lifetime-of-postgresql-client-certificates-in-cloudnativepg-1.31/",
+   "domain": "gabrielebartolini.it",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-24T07:08:51Z"
+  },
+  {
+   "title": "Jiaheng Huang et al. (arXiv 2612.38209): IntentGuard: SQL Recovery When the Initial Query Is Wrong",
+   "url": "https://arxiv.org/abs/2612.38209",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-24T07:08:51Z"
+  },
+  {
+   "title": "Neon (Sam Willis & Kevin De Porre): Let your queries decide what to load: Neon Realtime now supports query-driven sync",
+   "url": "https://neon.com/blog/neon-realtime-query-driven-sync",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-24T07:08:51Z"
+  },
+  {
    "title": "ClickHouse (Amog Iska): Lessons From Strict Overcommit on Postgres",
    "url": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
    "domain": "clickhouse.com",
