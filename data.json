@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "title": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
+   "url": "https://efraingaray.com/en/blog/pgvector-1-0-medido/",
+   "domain": "efraingaray.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-25T07:11:07Z"
+  },
+  {
+   "title": "Jyoti Leeka (Microsoft, arXiv 2612.40654): Regression Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+   "url": "https://arxiv.org/abs/2612.40654",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-25T07:11:07Z"
+  },
+  {
+   "title": "Semab Tariq (Stormatics): PostgreSQL 14 to 18: What Teams Asked Us",
+   "url": "https://stormatics.tech/blogs/blue-green-upgrade-questions",
+   "domain": "stormatics.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-25T07:11:07Z"
+  },
+  {
    "title": "Ashwin Gerard Colaco et al. (arXiv 2612.38503): Farsight: A Database-Native Framework for LLM-Backed Query Processing",
    "url": "https://arxiv.org/abs/2612.38503",
    "domain": "arxiv.org",
