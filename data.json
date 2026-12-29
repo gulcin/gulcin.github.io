@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Alexey Milovidov): Alexey's favorite features of 2026",
+   "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-28T07:05:24Z"
+  },
+  {
+   "title": "Kiran Sabne: Supabase RLS Performance: IN vs ANY(ARRAY) at 10M Rows",
+   "url": "https://dev.to/kiransabne04/supabase-rls-performance-in-vs-anyarray-at-10m-rows-4g16",
+   "domain": "dev.to",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Databases"
+   ],
+   "added": "2026-12-28T07:05:24Z"
+  },
+  {
+   "title": "NaatiDB (Nkosinathi Sangweni): Ending the Two-Database Tax: Columnar Analytics Inside a PostgreSQL 18.7 Kernel",
+   "url": "https://kosinatti.com/blog/ending-the-two-database-tax/",
+   "domain": "kosinatti.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "ClickHouse",
+    "Databases",
+    "Industry"
+   ],
+   "added": "2026-12-28T07:05:24Z"
+  },
+  {
    "title": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
    "url": "https://efraingaray.com/en/blog/pgvector-1-0-medido/",
    "domain": "efraingaray.com",
