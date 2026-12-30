@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Manan Gupta, Andrey Chudnovskiy): Inside WalListener: Open sourcing and technical deep-dive",
+   "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "ClickHouse"
+   ],
+   "added": "2026-12-29T07:12:26Z"
+  },
+  {
+   "title": "Percona (Breno Baima, Jobin Augustine): Logical Failover Slots for Subscriptions, Part 1: Built-in Features",
+   "url": "https://www.percona.com/blog/logical-failover-slots-for-subscriptions-a-postgresql-part1-built-in-features/",
+   "domain": "percona.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-29T07:12:26Z"
+  },
+  {
+   "title": "Stormatics (Shridhar Khanal): Why statement_timeout Can't Stop a Query Stuck in ClientWrite",
+   "url": "https://stormatics.tech/blogs/postgresql-clientwrite-statement-timeout",
+   "domain": "stormatics.tech",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-29T07:12:26Z"
+  },
+  {
    "title": "ClickHouse (Alexey Milovidov): Alexey's favorite features of 2026",
    "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
    "domain": "clickhouse.com",
