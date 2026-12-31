@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "title": "arXiv 2612.41935: Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents (SQL Server engineering agents)",
+   "url": "https://arxiv.org/abs/2612.41935",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-30T07:08:45Z"
+  },
+  {
+   "title": "arXiv 2612.43464: Delivery Guarantees as a System Property: Crash-Conformance Study of Transactional Outbox/Inbox Libraries",
+   "url": "https://arxiv.org/abs/2612.43464",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases"
+   ],
+   "added": "2026-12-30T07:08:45Z"
+  },
+  {
+   "title": "depesz: Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table",
+   "url": "https://www.depesz.com/2026/12/29/waiting-for-postgresql-20-allow-logical-replication-conflicts-to-be-logged-to-a-table/",
+   "domain": "depesz.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-30T07:08:45Z"
+  },
+  {
    "title": "ClickHouse (Manan Gupta, Andrey Chudnovskiy): Inside WalListener: Open sourcing and technical deep-dive",
    "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
    "domain": "clickhouse.com",
