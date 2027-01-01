@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "title": "Neon (Carlota Soto): How to debug your entire Neon backend with your agent",
+   "url": "https://neon.com/blog/debug-your-neon-backend-with-your-agent",
+   "domain": "neon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
+   "title": "ClickHouse (Al Brown): A database written in blood",
+   "url": "https://clickhouse.com/blog/a-database-written-in-blood",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
+   "title": "Pavlo Golub: Postgres 20 adds IMPLIES, and you don't need it [VIDEO]",
+   "url": "https://pashagolub.github.io/blog/2026/postgres-20-implies/",
+   "domain": "pashagolub.github.io",
+   "category": "podcasts",
+   "type": "Talk/Video",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
+   "title": "arXiv 2612.47759: SQLAct: SQL as the Action Space for Web Agents (MIT/NYU/Cornell, Madden, Cafarella)",
+   "url": "https://arxiv.org/abs/2612.47759",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "AI/LLMs",
+    "Databases"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
+   "title": "Gabriele Bartolini: Klio in numbers: backing up a 3 TB PostgreSQL database on Kubernetes",
+   "url": "https://www.gabrielebartolini.it/articles/2026/12/klio-in-numbers-backing-up-a-3-tb-postgresql-database-on-kubernetes/",
+   "domain": "gabrielebartolini.it",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
+   "title": "AWS (Dione Ewang, Colins Chi Tangie): Keep logical replication slots across RDS for PostgreSQL upgrades",
+   "url": "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/",
+   "domain": "aws.amazon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
+   ],
+   "added": "2026-12-31T07:06:12Z"
+  },
+  {
    "title": "arXiv 2612.41935: Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents (SQL Server engineering agents)",
    "url": "https://arxiv.org/abs/2612.41935",
    "domain": "arxiv.org",
