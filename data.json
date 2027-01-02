@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "title": "ClickHouse (Mark Needham, Tom Schreiber): ClickHouse releases in numbers: 2026",
+   "url": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+   "domain": "clickhouse.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "ClickHouse",
+    "AI/LLMs",
+    "Industry"
+   ],
+   "added": "2027-01-01T07:08:29Z"
+  },
+  {
+   "title": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+   "url": "https://java-architect.blogspot.com/2026/12/postgresql-19-two-concurrent-inserts.html",
+   "domain": "java-architect.blogspot.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres"
+   ],
+   "added": "2027-01-01T07:08:29Z"
+  },
+  {
+   "title": "AWS: Query Apache Iceberg and Parquet data from Amazon Aurora PostgreSQL (aurora_analytics)",
+   "url": "https://aws.amazon.com/blogs/database/query-apache-iceberg-and-parquet-data-from-amazon-aurora-postgresql/",
+   "domain": "aws.amazon.com",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "DuckDB",
+    "Databases",
+    "AI/LLMs"
+   ],
+   "added": "2027-01-01T07:08:29Z"
+  },
+  {
+   "title": "arXiv 2612.49671: ZeroCDC: One-to-Many Database Replication Without a Change Log (Andreas Andreakis)",
+   "url": "https://arxiv.org/abs/2612.49671",
+   "domain": "arxiv.org",
+   "category": "papers",
+   "type": "Paper",
+   "status": "backlog",
+   "topics": [
+    "Databases",
+    "Postgres",
+    "ClickHouse"
+   ],
+   "added": "2027-01-01T07:08:29Z"
+  },
+  {
+   "title": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+   "url": "https://www.gabrielebartolini.it/articles/2026/12/cloudnativepg-in-2026-incubation-three-releases-and-an-ecosystem/",
+   "domain": "gabrielebartolini.it",
+   "category": "articles",
+   "type": "Blog",
+   "status": "backlog",
+   "topics": [
+    "Postgres",
+    "Industry"
+   ],
+   "added": "2027-01-01T07:08:29Z"
+  },
+  {
    "title": "Neon (Carlota Soto): How to debug your entire Neon backend with your agent",
    "url": "https://neon.com/blog/debug-your-neon-backend-with-your-agent",
    "domain": "neon.com",
