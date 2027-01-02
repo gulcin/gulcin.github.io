@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
+   "url": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
+   "publisher": "ClickHouse (Timur Solodovnikov)",
+   "date": "2026-12-15",
+   "kind": "blog",
+   "context": "Thanks her for reviewing the post"
+  },
+  {
    "title": "Schedule - Gülçin Yıldırım Jelinek — PGConf.PL 2026",
    "url": "https://www.postgresql.eu/events/pgconfpl2026/schedule/speaker/281-gulcin-yldrm-jelinek/",
    "publisher": "PostgreSQL Europe (PGConf.PL)",
